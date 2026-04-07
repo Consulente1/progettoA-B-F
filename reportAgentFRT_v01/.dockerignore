@@ -1,0 +1,28 @@
+# General
+.git
+.github
+.env
+.env.*
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Frontend build/cache
+mars-frontend/node_modules
+mars-frontend/.next
+mars-frontend/.turbo
+
+# Local outputs and artifacts
+reports/
+output/
+charts/
+visualizations/
+backend_logs.txt
+
+# Tests and notebooks
+tests/*.ipynb
+tests/**/*.ipynb
+.pytest_cache/
+

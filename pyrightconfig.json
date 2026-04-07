@@ -1,0 +1,16 @@
+{
+  "include": [
+    "*.py",
+    "pages"
+  ],
+  "exclude": [
+    "**/__pycache__",
+    "frontend",
+    "old"
+  ],
+  "extraPaths": [
+    ".",
+    "reportAgentFRT_v01"
+  ],
+  "reportMissingImports": true
+}

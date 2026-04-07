@@ -1,0 +1,62 @@
+# ======================
+# ENV / SECRETS
+# ======================
+.env
+.env.*
+*.env
+
+# ======================
+# PYTHON
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.log
+
+.venv/
+venv/
+env/
+
+# ======================
+# NODE / REACT
+# ======================
+node_modules/
+dist/
+build/
+.next/
+out/
+
+# ======================
+# OS FILES
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# IDE
+# ======================
+.vscode/
+.idea/
+
+# ======================
+# UPLOAD / OUTPUT FILES
+# ======================
+uploads/
+data/
+outputs/
+reports/
+tmp/
+
+# ======================
+# CACHE
+# ======================
+.cache/
+pytest_cache/
+
+# ======================
+# AZURE / LOCAL CONFIG
+# ======================
+.azure/
